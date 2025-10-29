@@ -1,0 +1,71 @@
+h1 {
+  font-family: "GFS Didot", serif;
+  font-weight: 600;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.introduction {
+  display: flex;
+  flex-direction: row-reverse;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+form {
+  align-self: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.avaluations {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+  justify-items: center;
+}
+
+h2 {
+  background-color: #d1f8ef;
+  text-align: center;
+  font-family: "GFS Didot", serif;
+  font-weight: 600;
+}
+
+p,
+li {
+  text-align: justify;
+}
+
+footer {
+  text-align: right;
+  background-color: #a1e3f9;
+}
+
+@media (max-width: 770px) {
+  h1 {
+    font-size: 1.9rem;
+    text-align: center;
+  }
+
+  .introduction {
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .avaluations {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 0;
+    justify-items: left;
+  }
+
+  p,
+  li {
+    text-align: justify;
+  }
+}
